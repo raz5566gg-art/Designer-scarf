@@ -12,9 +12,13 @@ givenchy scarves
 
 https://designerscarf.co.uk/collections/pre-owned-givenchy
 
-# wool scarf
+ wool scarf
 
 https://designerscarf.co.uk/
+
+burberry logo scarf
+
+https://designerscarf.co.uk/products/burberry-authentic-logo-cashmere-blue-scarf
 
 
 
